@@ -55,3 +55,9 @@ Imported media is session-only in this version and is cleared when the page is r
 - The editor includes trim start/end controls and an MP4 export panel.
 - MP4 rendering uses FFmpeg.wasm loaded from a CDN; the first export needs an internet connection and larger files may need substantial browser memory.
 - AI generation remains a concept UI until a secure backend and provider are connected.
+
+
+## V5 homepage visuals
+
+- `assets/anime-hero-background.jpg` is the cinematic anime artwork used as the homepage hero background.
+- `assets/anime-template-preview.jpg` is the featured anime-inspired template preview shown on the homepage.
