@@ -4,6 +4,8 @@ A responsive, dark-mode AI video editing platform starter with a regal emerald-g
 
 ## What's included
 
+This v2 refinement improves sidebar contrast, logo sizing, spacing, button styling, and body-text readability. The logo asset is trimmed to remove excess transparent canvas.
+
 - Dedicated **Home** landing page.
 - Separate **Video Editor**, **My Media**, **AI Studio**, and **Brand Kit** sections.
 - Larger, more readable typography and responsive layouts.
