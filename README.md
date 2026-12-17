@@ -1,47 +1,48 @@
 # Keichan AI
 
-A dark, emerald-green starter interface for an AI video-editing website.
+A responsive, dark-mode AI video editing platform starter with a regal emerald-green visual identity.
 
-## Preview locally
+## What's included
 
-1. Download or clone this repository.
-2. Open `index.html` in a modern browser.
+- Dedicated **Home** landing page.
+- Separate **Video Editor**, **My Media**, **AI Studio**, and **Brand Kit** sections.
+- Larger, more readable typography and responsive layouts.
+- Logo asset referenced consistently from `assets/keichan-ai-logo.png`.
+- Local video import, drag-and-drop, browser preview, playback, aspect-ratio preview, color adjustments, and text overlays.
+- Session-only media library for imported videos and images.
+- AI Studio creative brief builder (front-end concept only).
 
-No build step or package installation is required.
+## Run locally
 
-## Publish with GitHub Pages
+Open `index.html` in a modern browser. No build step or package installation is needed.
 
-1. Create a GitHub repository (for example, `keichan-ai`).
-2. Upload all files and folders in this project to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select your main branch and the `/ (root)` folder, then save.
-6. Wait for GitHub Pages to publish your site.
+## Publish to GitHub Pages
 
-## Included in this starter
+1. Upload the **contents** of this folder to the root of your `aivideo` repository.
+2. Make sure the repository has this structure:
 
-- Responsive dark-mode UI with a regal emerald-green palette.
-- Keichan AI logo artwork in `assets/keichan-ai-logo.png`.
-- Local video import with drag-and-drop support.
-- Browser-based video preview and playback controls.
-- Live brightness, contrast, and saturation adjustments.
-- Caption overlay and aspect-ratio preview.
-- Timeline-style visual workspace.
+   ```text
+   aivideo/
+   ├── assets/
+   │   └── keichan-ai-logo.png
+   ├── index.html
+   ├── styles.css
+   ├── app.js
+   └── README.md
+   ```
 
-## Important: AI and export functionality
+3. Commit the changes to the `main` branch.
+4. In **Settings → Pages**, choose **Deploy from a branch**, `main`, and `/(root)`.
+5. Wait for the GitHub Pages deployment to finish.
 
-This is a front-end starter, not a complete AI video-processing backend. Video files are previewed locally in the browser. AI generation, automatic subtitles, smart cuts, and rendered video export require a backend or third-party video/AI API.
+Your project site should be available at `https://genggeng18-svg.github.io/aivideo/`.
 
-Do not put secret API keys in frontend JavaScript or in a public GitHub repository. Add a secure backend (for example, a serverless function) to call paid or private APIs.
+## Logo troubleshooting
 
-## Project structure
+The logo is loaded with a relative path: `assets/keichan-ai-logo.png`. The filename and capitalization must match exactly. Upload the `assets` folder itself; do not upload only the PNG into the repository root.
 
-```text
-keichan-ai/
-├── assets/
-│   └── keichan-ai-logo.png
-├── index.html
-├── styles.css
-├── app.js
-└── README.md
-```
+## Important functionality notes
+
+This is a front-end starter, not a complete AI video-processing service. Browser preview and simple visual adjustments work locally, but this starter does not render/export a newly edited video. AI generation, auto subtitles, smart cuts, and generative effects require a secure backend and a connected AI/video API. Never put private API keys in frontend JavaScript or a public GitHub repository.
+
+Imported media is session-only in this version and is cleared when the page is refreshed or closed.

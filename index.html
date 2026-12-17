@@ -1,136 +1,69 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07110e">
-  <meta name="description" content="Keichan AI — a focused, emerald-dark workspace for your video ideas.">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07130d"><meta name="description" content="Keichan AI — a creative workspace for video editing and AI-powered ideas.">
   <title>Keichan AI — Creative Studio</title>
   <link rel="icon" type="image/png" href="assets/keichan-ai-logo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="app-shell">
-    <aside class="sidebar">
-      <a class="brand" href="#" aria-label="Keichan AI home">
-        <span class="brand-symbol">K<span>✦</span></span>
-        <span class="brand-name">KEICHAN <b>AI</b></span>
-      </a>
-      <div class="side-label">WORKSPACE</div>
-      <button class="side-link selected" data-view="editor"><span>▣</span> Video editor</button>
-      <button class="side-link" data-view="assets"><span>▤</span> My media <em>01</em></button>
-      <button class="side-link" data-view="brand"><span>✧</span> Brand kit</button>
-      <div class="side-bottom">
-        <div class="storage-card">
-          <div class="storage-icon">✦</div>
-          <b>Your creative space</b>
-          <p>Bring your footage in and start shaping your next idea.</p>
-          <span>LOCAL WORKSPACE</span>
-        </div>
-        <div class="profile-row"><div class="avatar">K</div><div><b>Keichan Studio</b><small>Personal workspace</small></div><span class="more">···</span></div>
+<div class="app-shell">
+  <aside class="sidebar">
+    <button class="brand" data-page="home" aria-label="Keichan AI home"><img src="assets/keichan-ai-logo.png" alt="Keichan AI logo"><span class="brand-fallback">KEICHAN <b>AI</b></span></button>
+    <div class="nav-label">WORKSPACE</div>
+    <nav class="side-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-page="home"><span class="nav-icon">⌂</span>Home</button>
+      <button class="nav-link" data-page="editor"><span class="nav-icon">▣</span>Video editor</button>
+      <button class="nav-link" data-page="media"><span class="nav-icon">▤</span>My media</button>
+      <button class="nav-link" data-page="studio"><span class="nav-icon">✧</span>AI studio <span class="soon">BETA</span></button>
+      <button class="nav-link" data-page="brand"><span class="nav-icon">◈</span>Brand kit</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="sidebar-promo"><span class="promo-glyph">✦</span><b>Your ideas, in motion.</b><p>A calm space to create, refine and bring your videos to life.</p></div><div class="profile"><div class="profile-avatar">K</div><div><b>Keichan Studio</b><small>Personal workspace</small></div><span class="profile-dots">···</span></div></div>
+  </aside>
+
+  <main class="main-area">
+    <header class="topbar"><div class="mobile-brand">KEICHAN <b>AI</b></div><div class="crumbs"><span>Workspace</span><i>/</i><b id="pageCrumb">Home</b></div><div class="topbar-right"><span class="saved-status"><i></i> Local workspace</span><button class="top-avatar" aria-label="Profile">K</button></div></header>
+
+    <!-- HOME -->
+    <section class="page active" id="page-home">
+      <div class="home-hero">
+        <div class="hero-copy"><div class="eyebrow"><span></span> YOUR CREATIVE SPACE</div><h1>Ideas deserve<br><em>to be in motion.</em></h1><p>Welcome to Keichan AI. A focused workspace to shape your footage, explore ideas and create videos with intention.</p><div class="hero-actions"><button class="primary-btn" data-page="editor">Open video editor <span>↗</span></button><button class="secondary-btn" data-page="studio">Explore AI studio</button></div><div class="hero-footnote"><span class="tiny-check">✓</span> Your files stay in your browser in this starter version.</div></div>
+        <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-mark"><img src="assets/keichan-ai-logo.png" alt="Keichan AI"></div><div class="art-caption"><span>KEICHAN / 001</span><b>CREATE WITHOUT LIMITS.</b></div><div class="art-spark spark-a">✦</div><div class="art-spark spark-b">✧</div></div>
       </div>
-    </aside>
+      <div class="section-heading"><div><div class="section-eyebrow">START CREATING</div><h2>Your creative tools</h2><p>Choose a workspace. Each tool has its own dedicated space.</p></div><span class="section-count">01 — 04</span></div>
+      <div class="feature-grid">
+        <button class="feature-card feature-primary" data-page="editor"><span class="feature-icon">▣</span><span class="feature-number">01 / EDIT</span><h3>Video editor</h3><p>Import a clip, preview your footage and fine-tune the look with simple editing controls.</p><span class="feature-link">Open editor <b>↗</b></span><span class="feature-decoration edit-decoration">▶</span></button>
+        <button class="feature-card" data-page="media"><span class="feature-icon">▤</span><span class="feature-number">02 / ORGANIZE</span><h3>My media</h3><p>Keep your imported videos and creative assets together in one organized library.</p><span class="feature-link">View media <b>↗</b></span><span class="feature-decoration media-decoration">▧</span></button>
+        <button class="feature-card" data-page="studio"><span class="feature-icon">✧</span><span class="feature-number">03 / IMAGINE</span><h3>AI studio</h3><p>Build a prompt and plan an AI-assisted video concept in a dedicated workspace.</p><span class="feature-link">Explore studio <b>↗</b></span><span class="feature-decoration studio-decoration">✳</span></button>
+        <button class="feature-card" data-page="brand"><span class="feature-icon">◈</span><span class="feature-number">04 / DEFINE</span><h3>Brand kit</h3><p>Keep your visual identity close with your logo, palette and typography.</p><span class="feature-link">Open brand kit <b>↗</b></span><span class="feature-decoration brand-decoration">◈</span></button>
+      </div>
+      <div class="home-bottom"><div><span class="bottom-star">✦</span><div><b>Made for your next idea.</b><p>Start with one clip. Make one thoughtful edit. Keep creating.</p></div></div><span class="mono-note">EDIT · ENHANCE · CREATE</span></div>
+    </section>
 
-    <main class="main">
-      <header class="topbar">
-        <div class="breadcrumbs"><span>Workspace</span><i>/</i><b>Video editor</b></div>
-        <div class="top-actions"><span class="saved"><i></i> Saved locally</span><button class="help-btn" aria-label="Help">?</button><button class="avatar small-avatar">K</button></div>
-      </header>
+    <!-- EDITOR -->
+    <section class="page" id="page-editor">
+      <div class="page-intro"><div><div class="eyebrow"><span></span> CREATION WORKSPACE</div><h1>Video <em>editor.</em></h1><p>Bring in a clip and shape the details. Your preview runs locally in this browser.</p></div><button class="secondary-btn" id="resetProject">↺ Reset project</button></div>
+      <div class="editor-layout">
+        <aside class="editor-tools panel"><div class="panel-title"><b>Media source</b><span>01</span></div><label class="upload-zone" id="dropZone" for="videoInput"><span class="upload-symbol">↑</span><b>Import a video</b><span>Drop a file or <u>browse</u></span><small>MP4 · MOV · WEBM</small></label><input id="videoInput" type="file" accept="video/*" hidden><div class="selected-file" id="selectedFile"><span class="file-icon">▶</span><span><b>No clip selected</b><small>Your clip will appear here.</small></span></div><div class="panel-divider"></div><div class="panel-title"><b>Editing tools</b><span>02</span></div><button class="tool-tab selected" data-tool="color"><span>◐</span><span><b>Color & light</b><small>Adjust your footage</small></span><i>›</i></button><button class="tool-tab" data-tool="text"><span>T</span><span><b>Text overlay</b><small>Add a title or caption</small></span><i>›</i></button><button class="tool-tab" data-tool="ai"><span>✧</span><span><b>AI assistant</b><small>Integration-ready tools</small></span><i>›</i></button></aside>
+        <section class="editor-center panel"><div class="canvas-toolbar"><b>Preview canvas</b><div><span class="live-indicator"><i></i> PREVIEW</span><select id="aspectSelect" aria-label="Aspect ratio"><option value="16:9">16:9</option><option value="9:16">9:16</option><option value="1:1">1:1</option></select></div></div><div class="video-frame" id="videoFrame"><div class="empty-state" id="emptyState"><div class="empty-mark">K<span>✦</span></div><b>Your canvas is ready.</b><p>Import a video to see it here.</p><label for="videoInput" class="add-video">＋ Add video</label></div><video id="videoPreview" controls playsinline hidden></video><div class="video-caption" id="captionPreview"></div></div><div class="playback-bar"><span id="timecode">00:00 / 00:00</span><div><button id="backBtn" aria-label="Back five seconds">−5</button><button class="play-btn" id="playBtn" disabled aria-label="Play">▶</button><button id="forwardBtn" aria-label="Forward five seconds">+5</button></div><span class="mono-note">LOCAL PREVIEW</span></div><div class="timeline-area"><div class="timeline-heading"><b>Timeline</b><span id="clipDuration">No clip loaded</span><span id="timelineClock">00:00</span></div><div class="timeline-row"><span>VIDEO</span><div class="timeline-track"><div id="clipProgress"></div></div></div><div class="timeline-row"><span>TEXT</span><div class="timeline-track text-track">Caption overlay</div></div></div></section>
+        <aside class="properties panel"><div class="panel-title"><b>Properties</b><span>03</span></div><div id="colorPanel"><h3>Color & light</h3><label class="range-label" for="brightness">Brightness <output id="brightnessOut">100%</output></label><input type="range" id="brightness" min="50" max="150" value="100"><label class="range-label" for="contrast">Contrast <output id="contrastOut">100%</output></label><input type="range" id="contrast" min="50" max="160" value="100"><label class="range-label" for="saturation">Saturation <output id="saturationOut">100%</output></label><input type="range" id="saturation" min="0" max="200" value="100"></div><div id="textPanel" hidden><h3>Text overlay</h3><label class="field-label" for="captionInput">Caption text</label><input class="text-input" id="captionInput" maxlength="80" placeholder="Write a title…"><label class="range-label" for="captionSize">Text size <output id="captionSizeOut">24px</output></label><input type="range" id="captionSize" min="14" max="48" value="24"></div><div id="aiPanel" hidden><h3>AI assistant</h3><div class="integration-card"><span>✧</span><b>Bring your AI tools here.</b><p>Connect a secure AI service to enable smart cuts, auto subtitles and generative effects.</p><small>BACKEND CONNECTION REQUIRED</small></div></div><button class="reset-adjustments" id="resetAdjustments">↺ Reset adjustments</button><div class="privacy-note"><b>⌁ Your files stay yours.</b><p>This starter previews your selected video locally. It does not upload your footage to a server.</p></div></aside>
+      </div>
+    </section>
 
-      <section class="welcome-row">
-        <div>
-          <div class="eyebrow"><span></span> YOUR CREATIVE WORKSPACE</div>
-          <h1>Make something <span>remarkable.</span></h1>
-          <p>Every great video starts with an idea. Let's bring yours to life.</p>
-        </div>
-        <div class="date-chip"><span class="live-dot"></span> CREATIVE MODE <b>01</b></div>
-      </section>
+    <!-- MEDIA -->
+    <section class="page" id="page-media"><div class="page-intro"><div><div class="eyebrow"><span></span> YOUR LIBRARY</div><h1>My <em>media.</em></h1><p>A dedicated home for the video files you import during this session.</p></div><label class="primary-btn upload-library" for="mediaInput">＋ Import media</label><input id="mediaInput" type="file" accept="video/*,image/*" multiple hidden></div><div class="library-toolbar"><div><b>Recent files</b><span id="libraryCount">0 ITEMS</span></div><span class="mono-note">BROWSER SESSION</span></div><div class="media-empty" id="mediaEmpty"><div class="empty-library-icon">▤</div><h2>Your library is waiting.</h2><p>Import a video or image and it will appear here for this session.</p><label class="secondary-btn" for="mediaInput">Browse files</label></div><div class="library-grid" id="libraryGrid"></div><p class="session-note">Note: files are not permanently stored yet. Refreshing or closing the browser clears this demo library.</p></section>
 
-      <section class="editor-card" id="editor">
-        <div class="editor-head">
-          <div><div class="section-kicker">PROJECT / 001</div><h2>Untitled project <span class="edit-pencil">↗</span></h2></div>
-          <div class="editor-actions"><button class="subtle-btn" id="resetAll">↺ Reset</button><button class="export-btn" id="exportBtn">Export <span>↗</span></button></div>
-        </div>
-        <div class="editor-grid">
-          <section class="media-column">
-            <div class="column-heading"><b>Media library</b><span id="mediaCount">0 FILES</span></div>
-            <label class="upload-box" for="videoInput" id="dropZone">
-              <div class="upload-symbol">↑</div>
-              <b>Import your video</b>
-              <span>Drag a file here or <u>browse files</u></span>
-              <small>MP4, MOV, WEBM · Local preview</small>
-            </label>
-            <input id="videoInput" type="file" accept="video/*" hidden>
-            <div class="media-file" id="mediaFile"><div class="file-thumb">▶</div><div><b>No video selected</b><small>Your imported clip will appear here.</small></div></div>
-            <div class="column-heading tools-heading"><b>Quick tools</b><span>ADJUST</span></div>
-            <button class="quick-tool active" data-tool="color"><span>◐</span><span><b>Color & light</b><small>Brightness, contrast, saturation</small></span><i>›</i></button>
-            <button class="quick-tool" data-tool="caption"><span>T</span><span><b>Text overlay</b><small>Add a title to your video</small></span><i>›</i></button>
-            <button class="quick-tool" data-tool="ai"><span>✧</span><span><b>AI assistant</b><small>Connect an AI service to enable</small></span><i>›</i></button>
-          </section>
+    <!-- AI STUDIO -->
+    <section class="page" id="page-studio"><div class="page-intro"><div><div class="eyebrow"><span></span> EXPERIMENTAL WORKSPACE</div><h1>AI <em>studio.</em></h1><p>Shape a video idea with a prompt. This is a front-end concept until an AI video provider is connected.</p></div><span class="beta-pill">BETA EXPERIENCE</span></div><div class="studio-layout"><div class="studio-main panel"><div class="studio-step">01 <span>DESCRIBE YOUR IDEA</span></div><h2>What should your video look like?</h2><p class="studio-description">Describe the scene, mood, movement and visual style you want to create.</p><label class="field-label" for="promptInput">YOUR VIDEO PROMPT</label><textarea id="promptInput" placeholder="A cinematic wide shot of a quiet city at night, emerald reflections on wet streets, slow camera movement…"></textarea><div class="prompt-bottom"><span id="promptCount">0 / 500</span><button class="primary-btn" id="conceptBtn">Build my concept <span>↗</span></button></div><div class="prompt-result" id="promptResult" hidden><div class="result-heading"><b>YOUR CREATIVE BRIEF</b><span>LOCAL PREVIEW</span></div><p id="resultText"></p></div></div><aside class="studio-side panel"><div class="panel-title"><b>Creative direction</b><span>02</span></div><label class="field-label" for="styleSelect">VISUAL STYLE</label><select class="wide-select" id="styleSelect"><option>Cinematic</option><option>Documentary</option><option>Dreamlike</option><option>Minimalist</option><option>Futuristic</option></select><label class="field-label" for="motionSelect">CAMERA MOVEMENT</label><select class="wide-select" id="motionSelect"><option>Slow and smooth</option><option>Static shot</option><option>Dynamic tracking</option><option>Handheld</option><option>Orbiting camera</option></select><label class="field-label" for="durationSelect">TARGET LENGTH</label><select class="wide-select" id="durationSelect"><option>5 seconds</option><option>10 seconds</option><option>15 seconds</option><option>30 seconds</option></select><div class="ai-connection-note"><span>✦</span><b>Ready for an AI connection</b><p>Generation requires a secure backend and an AI video API. Never place private API keys in this public repository.</p></div></aside></div></section>
 
-          <section class="canvas-column">
-            <div class="canvas-heading"><b>Preview canvas</b><div><span class="canvas-live"><i></i> LIVE PREVIEW</span><select id="aspectSelect" aria-label="Canvas aspect ratio"><option value="16:9">16:9</option><option value="9:16">9:16</option><option value="1:1">1:1</option></select></div></div>
-            <div class="video-frame" id="videoFrame">
-              <div class="empty-state" id="emptyState">
-                <div class="empty-logo"><img src="assets/keichan-ai-logo.png" alt="Keichan AI logo"></div>
-                <b>Your canvas is waiting.</b>
-                <span>Import a video to begin editing.</span>
-                <label for="videoInput" class="empty-upload">＋ Add video</label>
-              </div>
-              <video id="videoPreview" controls playsinline hidden></video>
-              <div class="video-caption" id="captionPreview"></div>
-            </div>
-            <div class="playback-row">
-              <span id="timecode">00:00 / 00:00</span>
-              <div class="playback-center"><button id="backBtn" aria-label="Back 5 seconds">−5</button><button class="play-button" id="playBtn" aria-label="Play video" disabled>▶</button><button id="forwardBtn" aria-label="Forward 5 seconds">+5</button></div>
-              <span class="preview-label">PREVIEW</span>
-            </div>
-            <div class="timeline">
-              <div class="timeline-top"><b>Timeline</b><span id="clipDuration">No clip loaded</span><span class="timeline-time">00:00:00</span></div>
-              <div class="timeline-track"><span class="track-label">VIDEO</span><div class="track-lane"><div class="clip-block" id="clipBlock"></div></div></div>
-              <div class="timeline-track"><span class="track-label">TEXT</span><div class="track-lane text-lane"><span>Caption layer</span></div></div>
-            </div>
-          </section>
-
-          <aside class="inspector-column">
-            <div class="column-heading"><b>Properties</b><span>EDIT PANEL</span></div>
-            <div id="colorPanel">
-              <div class="property-title">Color & light <span>◐</span></div>
-              <label class="range-label" for="brightness">Brightness <output id="brightnessOut">100%</output></label>
-              <input type="range" id="brightness" min="50" max="150" value="100">
-              <label class="range-label" for="contrast">Contrast <output id="contrastOut">100%</output></label>
-              <input type="range" id="contrast" min="50" max="160" value="100">
-              <label class="range-label" for="saturation">Saturation <output id="saturationOut">100%</output></label>
-              <input type="range" id="saturation" min="0" max="200" value="100">
-            </div>
-            <div id="captionPanel" hidden>
-              <div class="property-title">Text overlay <span>T</span></div>
-              <label class="range-label" for="captionInput">Caption text</label>
-              <input class="text-field" id="captionInput" maxlength="80" placeholder="Type your title…">
-              <label class="range-label" for="captionSize">Text size <output id="captionSizeOut">24px</output></label>
-              <input type="range" id="captionSize" min="14" max="48" value="24">
-            </div>
-            <div id="aiPanel" hidden>
-              <div class="property-title">AI assistant <span>✧</span></div>
-              <div class="ai-notice"><div class="ai-star">✦</div><b>Your AI tools, your way.</b><p>Connect an AI video service to add prompt-based edits, auto subtitles, smart cuts, and generative effects.</p><span>INTEGRATION READY</span></div>
-            </div>
-            <button class="reset-button" id="resetAdjustments">↺ &nbsp; Reset adjustments</button>
-            <div class="inspector-note"><span>✦</span><div><b>Made for creators</b><p>Your video is previewed locally in this browser. It is not uploaded anywhere.</p></div></div>
-          </aside>
-        </div>
-      </section>
-
-      <section class="bottom-row">
-        <div class="tip-card"><div class="tip-icon">✧</div><div><b>A little creative inspiration</b><p>Start with a short clip. Try a new color mood, add a simple title, and see where the story takes you.</p></div></div>
-        <div class="brand-mini"><img src="assets/keichan-ai-logo.png" alt="Keichan AI"><span>EDIT WITH INTENTION.</span></div>
-      </section>
-      <footer><span>© <span id="year"></span> KEICHAN AI</span><span>EDIT · ENHANCE · CREATE</span><span>BUILT FOR YOUR NEXT IDEA <b>✦</b></span></footer>
-    </main>
-  </div>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js"></script>
-</body>
-</html>
+    <!-- BRAND KIT -->
+    <section class="page" id="page-brand"><div class="page-intro"><div><div class="eyebrow"><span></span> VISUAL IDENTITY</div><h1>Brand <em>kit.</em></h1><p>The visual foundation of Keichan AI, collected in one place.</p></div></div><div class="brand-layout"><div class="brand-showcase panel"><div class="brand-showcase-label">PRIMARY LOGO</div><div class="brand-logo-display"><img src="assets/keichan-ai-logo.png" alt="Keichan AI logo"></div><div class="brand-wordmark">KEICHAN <b>AI</b></div><p>Minimalist. Focused. Forward-looking.</p></div><div class="brand-details"><div class="panel palette-panel"><div class="panel-title"><b>Color palette</b><span>01</span></div><div class="swatches"><button class="swatch" data-color="#07130d"><i style="background:#07130d"></i><b>Obsidian green</b><small>#07130D</small></button><button class="swatch" data-color="#10251a"><i style="background:#10251a"></i><b>Forest depth</b><small>#10251A</small></button><button class="swatch" data-color="#17613b"><i style="background:#17613b"></i><b>Regal green</b><small>#17613B</small></button><button class="swatch" data-color="#43d18b"><i style="background:#43d18b"></i><b>Emerald accent</b><small>#43D18B</small></button><button class="swatch" data-color="#dcefe2"><i style="background:#dcefe2"></i><b>Soft ivory</b><small>#DCEFE2</small></button></div></div><div class="panel type-panel"><div class="panel-title"><b>Typography</b><span>02</span></div><div class="type-sample"><span>HEADLINE / MANROPE EXTRA BOLD</span><b>Ideas in motion.</b></div><div class="type-sample"><span>BODY / MANROPE REGULAR</span><p>Clear words. Comfortable spacing. Readable at every size.</p></div><div class="type-sample"><span>DETAILS / DM MONO</span><code>EDIT · ENHANCE · CREATE</code></div></div></div></div></section>
+    <footer class="site-footer"><span>© <span id="year"></span> KEICHAN AI</span><span>EDIT · ENHANCE · CREATE</span><span>BUILT FOR YOUR NEXT IDEA <b>✦</b></span></footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
