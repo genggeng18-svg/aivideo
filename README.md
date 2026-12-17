@@ -48,3 +48,10 @@ The logo is loaded with a relative path: `assets/keichan-ai-logo.png`. The filen
 This is a front-end starter, not a complete AI video-processing service. Browser preview and simple visual adjustments work locally, but this starter does not render/export a newly edited video. AI generation, auto subtitles, smart cuts, and generative effects require a secure backend and a connected AI/video API. Never put private API keys in frontend JavaScript or a public GitHub repository.
 
 Imported media is session-only in this version and is cleared when the page is refreshed or closed.
+
+
+## V4 refinements
+- Sidebar and mobile header use the standalone emerald K symbol only, enlarged and centered.
+- The editor includes trim start/end controls and an MP4 export panel.
+- MP4 rendering uses FFmpeg.wasm loaded from a CDN; the first export needs an internet connection and larger files may need substantial browser memory.
+- AI generation remains a concept UI until a secure backend and provider are connected.
