@@ -150,3 +150,16 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
   .hero-actions > * { width: 100%; }
   .home-bottom { align-items: flex-start; }
 }
+
+/* Keichan AI V3 — practical MP4 export controls */
+.export-panel { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line, #223d2b); }
+.export-panel .panel-title { margin-bottom: 14px; }
+.export-panel .field-label { display:flex; justify-content:space-between; margin: 12px 0 6px; }
+.export-panel .text-input { width:100%; box-sizing:border-box; min-height:38px; padding:8px 10px; background:#07130d; border:1px solid #31553d; color:#f0f6f0; }
+.export-btn { width:100%; justify-content:center; margin-top:15px; }
+.export-btn:disabled { opacity:.48; cursor:not-allowed; }
+.export-progress { margin-top:13px; }
+.progress-track { height:6px; overflow:hidden; background:#1a3021; border-radius:20px; }
+.progress-track i { display:block; width:0; height:100%; background:#43d18b; transition:width .2s ease; }
+.export-progress small { display:block; margin-top:8px; color:#b3c2b6; font-size:11px; line-height:1.5; }
+.export-hint { color:#9aafa0; font-size:11px; line-height:1.65; margin:12px 0 0; }
