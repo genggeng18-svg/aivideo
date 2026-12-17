@@ -61,3 +61,10 @@ Imported media is session-only in this version and is cleared when the page is r
 
 - `assets/anime-hero-background.jpg` is the cinematic anime artwork used as the homepage hero background.
 - `assets/anime-template-preview.jpg` is the featured anime-inspired template preview shown on the homepage.
+
+
+## V6 visual update
+- Premium cinematic anime hero artwork and featured template poster.
+- Fixed hero artwork stacking so the background is visible.
+- Rebuilt featured-template layout with consistent image sizing and overlay labels.
+- Refined spacing, typography, card depth, borders and responsive behavior.
